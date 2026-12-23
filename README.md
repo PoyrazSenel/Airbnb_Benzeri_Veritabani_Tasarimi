@@ -1,0 +1,1 @@
+# Airbnb_Benzeri_Veritabani_Tasarimi
